@@ -1,6 +1,6 @@
 # AI Data Analyst
 
-A local AI-assisted (Agentic AI) data analysis framework built with **Python**, **Streamlit**, **SciPy**, **statsmodels**, **scikit-learn**, **PyTorch**, **Ollama**, and **LangChain**.
+A local AI-assisted (Agentic AI) data analysis framework for tabular data built with **Python**, **Streamlit**, **SciPy**, **statsmodels**, **scikit-learn**, **PyTorch**, **Ollama**, and **LangChain**.
 
 ## Overview
 
